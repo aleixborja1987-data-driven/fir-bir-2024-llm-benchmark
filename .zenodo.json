@@ -1,0 +1,37 @@
+{
+  "title": "Benchmarking Open- and Closed-Weight Large Language Models on Spanish Specialized Health Examinations: Reproducibility Package",
+  "version": "1.0.0",
+  "description": "Coded study data and analysis software for a comparison of six large language models on the 2024 Spanish FIR and BIR examinations. Each examination was evaluated under two prompting strategies with two replicates per condition. The package includes 9,600 officially scored item responses, request-level measurements, analysis code and summary tables, including item-cluster bootstrap confidence intervals for penalized examination scores. The data and study documentation are licensed under CC BY 4.0 and the contributor-authored software under MIT. The record excludes examination booklets, question and option text, images, answer-key files, raw model outputs, rationales and populated prompts.",
+  "creators": [
+    {
+      "name": "Calvera-Rayo, Alejandro"
+    },
+    {
+      "name": "Verdú, Gonzalo"
+    },
+    {
+      "name": "Morales-Ruiz, Manuel"
+    },
+    {
+      "name": "Fabregat-Bolufer, Aleix B."
+    }
+  ],
+  "upload_type": "dataset",
+  "license": "other-open",
+  "keywords": [
+    "large language models",
+    "benchmarking",
+    "FIR",
+    "BIR",
+    "Spain",
+    "examination scores",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/aleixborja1987-data-driven/fir-bir-2024-llm-benchmark",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}
