@@ -1,0 +1,25 @@
+condition_id,model,model_id,exam,strategy,raw_records,retained_request_records,minimum_attempts_from_counters_or_rows,logged_prespecified_complete
+deepseek_bir_item_wise,DeepSeek V4 Pro,deepseek-v4-pro,BIR,item-wise,420,420,420,not recorded
+deepseek_bir_whole_exam,DeepSeek V4 Pro,deepseek-v4-pro,BIR,whole-exam,2,2,2,not recorded
+deepseek_fir_item_wise,DeepSeek V4 Pro,deepseek-v4-pro,FIR,item-wise,420,420,420,not recorded
+deepseek_fir_whole_exam,DeepSeek V4 Pro,deepseek-v4-pro,FIR,whole-exam,2,2,2,not recorded
+gpt52_bir_item_wise,GPT-5.2,gpt-5.2-2025-12-11,BIR,item-wise,420,420,420,not recorded
+gpt52_bir_whole_exam,GPT-5.2,gpt-5.2-2025-12-11,BIR,whole-exam,2,2,2,not recorded
+gpt52_fir_item_wise,GPT-5.2,gpt-5.2-2025-12-11,FIR,item-wise,420,420,420,not recorded
+gpt52_fir_whole_exam,GPT-5.2,gpt-5.2-2025-12-11,FIR,whole-exam,2,2,2,not recorded
+grok_bir_item_wise,Grok 4.3,grok-4.3,BIR,item-wise,420,420,433,False
+grok_bir_whole_exam,Grok 4.3,grok-4.3,BIR,whole-exam,2,2,2,True
+grok_fir_item_wise,Grok 4.3,grok-4.3,FIR,item-wise,420,420,420,True
+grok_fir_whole_exam,Grok 4.3,grok-4.3,FIR,whole-exam,2,2,2,True
+kimi_bir_item_wise,Kimi K2.6,kimi-k2.6,BIR,item-wise,420,420,428,True
+kimi_bir_whole_exam,Kimi K2.6,kimi-k2.6,BIR,whole-exam,2,2,2,True
+kimi_fir_item_wise,Kimi K2.6,kimi-k2.6,FIR,item-wise,432,420,432,True
+kimi_fir_whole_exam,Kimi K2.6,kimi-k2.6,FIR,whole-exam,2,2,2,True
+opus_bir_item_wise,Claude Opus 4.8,claude-opus-4-8,BIR,item-wise,420,420,421,not recorded
+opus_bir_whole_exam,Claude Opus 4.8,claude-opus-4-8,BIR,whole-exam,2,2,2,True
+opus_fir_item_wise,Claude Opus 4.8,claude-opus-4-8,FIR,item-wise,420,420,421,not recorded
+opus_fir_whole_exam,Claude Opus 4.8,claude-opus-4-8,FIR,whole-exam,2,2,2,not recorded
+qwen_bir_item_wise,Qwen3-VL-235B-A22B-Instruct,qwen3-vl-235b-a22b-instruct,BIR,item-wise,420,420,420,not recorded
+qwen_bir_whole_exam,Qwen3-VL-235B-A22B-Instruct,qwen3-vl-235b-a22b-instruct,BIR,whole-exam,2,2,2,not recorded
+qwen_fir_item_wise,Qwen3-VL-235B-A22B-Instruct,qwen3-vl-235b-a22b-instruct,FIR,item-wise,420,420,420,not recorded
+qwen_fir_whole_exam,Qwen3-VL-235B-A22B-Instruct,qwen3-vl-235b-a22b-instruct,FIR,whole-exam,2,2,2,not recorded

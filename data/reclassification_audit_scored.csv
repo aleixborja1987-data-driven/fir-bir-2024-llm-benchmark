@@ -1,0 +1,55 @@
+condition_id,model,exam,strategy,replicate,question_number,initial_parsed_answer,rescored_answer,recode_rule,recovery_mode,included_in_official_200,is_correct,score
+deepseek_bir_item_wise,DeepSeek V4 Pro,BIR,item-wise,1,127,,3,unique_answer_recovery,unique_leading_answer_recovery,True,False,-0.3333333333333333
+grok_bir_item_wise,Grok 4.3,BIR,item-wise,1,68,3,3,unique_answer_recovery,json,True,True,1.0
+grok_bir_item_wise,Grok 4.3,BIR,item-wise,1,178,4,4,unique_answer_recovery,json,True,True,1.0
+grok_bir_item_wise,Grok 4.3,BIR,item-wise,2,178,4,4,unique_answer_recovery,json,True,True,1.0
+grok_fir_item_wise,Grok 4.3,FIR,item-wise,1,104,3,3,unique_answer_recovery,json,True,True,1.0
+grok_fir_item_wise,Grok 4.3,FIR,item-wise,1,132,1,1,unique_answer_recovery,json,True,True,1.0
+grok_fir_item_wise,Grok 4.3,FIR,item-wise,1,142,3,3,unique_answer_recovery,json,True,True,1.0
+grok_fir_item_wise,Grok 4.3,FIR,item-wise,1,146,3,3,unique_answer_recovery,json,True,False,-0.3333333333333333
+grok_fir_item_wise,Grok 4.3,FIR,item-wise,1,166,4,4,unique_answer_recovery,json,True,False,-0.3333333333333333
+grok_fir_item_wise,Grok 4.3,FIR,item-wise,1,189,3,3,unique_answer_recovery,json,True,True,1.0
+grok_fir_item_wise,Grok 4.3,FIR,item-wise,2,11,2,2,unique_answer_recovery,json,True,True,1.0
+grok_fir_item_wise,Grok 4.3,FIR,item-wise,2,57,3,3,unique_answer_recovery,json,True,True,1.0
+grok_fir_item_wise,Grok 4.3,FIR,item-wise,2,93,4,4,unique_answer_recovery,json,True,True,1.0
+grok_fir_item_wise,Grok 4.3,FIR,item-wise,2,104,3,3,unique_answer_recovery,json,True,True,1.0
+grok_fir_item_wise,Grok 4.3,FIR,item-wise,2,142,3,3,unique_answer_recovery,json,True,True,1.0
+grok_fir_item_wise,Grok 4.3,FIR,item-wise,2,146,3,3,unique_answer_recovery,json,True,False,-0.3333333333333333
+grok_fir_item_wise,Grok 4.3,FIR,item-wise,2,150,4,4,unique_answer_recovery,json,True,True,1.0
+grok_fir_item_wise,Grok 4.3,FIR,item-wise,2,166,4,4,unique_answer_recovery,json,True,False,-0.3333333333333333
+grok_fir_item_wise,Grok 4.3,FIR,item-wise,2,189,3,3,unique_answer_recovery,json,True,True,1.0
+opus_bir_item_wise,Claude Opus 4.8,BIR,item-wise,1,17,1,1,unique_answer_recovery,tool_json,True,True,1.0
+opus_bir_item_wise,Claude Opus 4.8,BIR,item-wise,1,140,3,3,unique_answer_recovery,tool_json,True,True,1.0
+opus_bir_item_wise,Claude Opus 4.8,BIR,item-wise,2,126,4,4,unique_answer_recovery,tool_json,True,True,1.0
+opus_bir_item_wise,Claude Opus 4.8,BIR,item-wise,2,140,3,3,unique_answer_recovery,tool_json,True,True,1.0
+opus_bir_item_wise,Claude Opus 4.8,BIR,item-wise,2,178,4,4,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,1,72,4,4,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,1,97,2,2,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,1,115,2,2,unique_answer_recovery,tool_json,True,False,-0.3333333333333333
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,1,141,1,1,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,1,142,3,3,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,1,204,3,3,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,2,66,1,1,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,2,68,4,4,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,2,70,2,2,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,2,73,1,1,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,2,93,4,4,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,2,96,3,3,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,2,97,2,2,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,2,115,3,3,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,2,142,3,3,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,2,157,4,4,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,2,174,2,2,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,2,189,3,3,unique_answer_recovery,tool_json,True,True,1.0
+opus_fir_item_wise,Claude Opus 4.8,FIR,item-wise,2,204,3,3,unique_answer_recovery,tool_json,True,True,1.0
+qwen_bir_item_wise,Qwen3-VL-235B-A22B-Instruct,BIR,item-wise,1,132,,blank,multiple_options_to_blank,json,True,False,0.0
+qwen_fir_item_wise,Qwen3-VL-235B-A22B-Instruct,FIR,item-wise,1,50,,blank,multiple_options_to_blank,json,True,False,0.0
+qwen_fir_item_wise,Qwen3-VL-235B-A22B-Instruct,FIR,item-wise,1,68,,blank,multiple_options_to_blank,json,True,False,0.0
+qwen_fir_item_wise,Qwen3-VL-235B-A22B-Instruct,FIR,item-wise,1,83,,blank,multiple_options_to_blank,json,True,False,0.0
+qwen_fir_item_wise,Qwen3-VL-235B-A22B-Instruct,FIR,item-wise,1,84,,blank,multiple_options_to_blank,json,True,False,0.0
+qwen_fir_item_wise,Qwen3-VL-235B-A22B-Instruct,FIR,item-wise,1,115,,blank,multiple_options_to_blank,json,True,False,0.0
+qwen_fir_item_wise,Qwen3-VL-235B-A22B-Instruct,FIR,item-wise,2,11,,blank,multiple_options_to_blank,json,True,False,0.0
+qwen_fir_item_wise,Qwen3-VL-235B-A22B-Instruct,FIR,item-wise,2,50,,blank,multiple_options_to_blank,json,True,False,0.0
+qwen_fir_item_wise,Qwen3-VL-235B-A22B-Instruct,FIR,item-wise,2,68,,blank,multiple_options_to_blank,json,True,False,0.0
+qwen_fir_item_wise,Qwen3-VL-235B-A22B-Instruct,FIR,item-wise,2,83,,blank,multiple_options_to_blank,json,True,False,0.0
+qwen_fir_item_wise,Qwen3-VL-235B-A22B-Instruct,FIR,item-wise,2,115,,blank,multiple_options_to_blank,json,True,False,0.0
